@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vocabulary & Future Tenses B1–B2</title>
+
+<style>
+:root {
+--main: #6575b9;
+--light: #edf0fc;
+--accent: #e8a77c;
+--text: #30364b;
+--green: #4b9b78;
+--red: #d66b6b;
+}
+
+* {
+box-sizing: border-box;
+}
+
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #f5f6fb;
+color: var(--text);
+line-height: 1.6;
+}
+
+header {
+background: linear-gradient(135deg, #6475b9, #929ed5);
+color: white;
+padding: 45px 20px;
+text-align: center;
+}
+
+header h1 {
+font-size: 32px;
+margin: 0;
+}
+
+header p {
+margin-bottom: 0;
+}
+
+nav {
+position: sticky;
+top: 0;
+z-index: 10;
+background: white;
+padding: 12px;
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 10px;
+box-shadow: 0 3px 12px #0000000c;
+}
+
+nav a {
+text-decoration: none;
+color: var(--main);
+font-weight: bold;
+font-size: 14px;
+padding: 7px 12px;
+border-radius: 20px;
+}
+
+nav a:hover {
+background: var(--light);
+}
+
+.container {
+max-width: 1050px;
+margin: auto;
+padding: 25px 18px;
+}
+
+.section {
+background: white;
+border-radius: 18px;
+padding: 25px;
+margin-bottom: 28px;
+box-shadow: 0 5px 20px #00000008;
+}
+
+h2 {
+color: var(--main);
+margin-top: 0;
+}
+
+h3 {
+color: #53639f;
+margin-top: 25px;
+}
+
+.subtitle {
+color: #777;
+margin-top: -10px;
+font-size: 14px;
+}
+
+button {
+border: none;
+border-radius: 10px;
+background: var(--main);
+color: white;
+padding: 11px 18px;
+cursor: pointer;
+font-size: 14px;
+font-weight: bold;
+margin: 5px 3px;
+}
+
+button:hover {
+filter: brightness(.92);
+}
+
+button.secondary {
+background: #e9ebf7;
+color: #53639f;
+}
+
+button.orange {
+background: var(--accent);
+color: white;
+}
+
+.cards {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+gap: 16px;
+margin-top: 20px;
+}
+
+.flip-card {
+height: 145px;
+perspective: 1000px;
+cursor: pointer;
+}
+
+.flip-inner {
+position: relative;
+width: 100%;
+height: 100%;
+transition: transform .6s;
+transform-style: preserve-3d;
+}
+
+.flip-card.flipped .flip-inner {
+transform: rotateY(180deg);
+}
+
+.flip-front, .flip-back {
+position: absolute;
+width: 100%;
+height: 100%;
+backface-visibility: hidden;
+border-radius: 15px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 15px;
+text-align: center;
+}
+
+.flip-front {
+background: linear-gradient(135deg, #e9edff, #dce2fb);
+color: #485993;
+border: 1px solid #d5dcf5;
+}
+
+.flip-front strong {
+font-size: 21px;
+}
+
+.flip-front small {
+margin-top: 12px;
+color: #8a91b2;
+}
+
+.flip-back {
+background: linear-gradient(135deg, #6d7fc2, #8998d1);
+color: white;
+transform: rotateY(180deg);
+font-size: 19px;
+font-weight: bold;
+}
+
+.progress {
+color: #777;
+font-size: 14px;
+margin-top: 12px;
+}
+
+.task {
+background: #fafaff;
+border: 1px solid #e6e9f7;
+border-radius: 14px;
+padding: 18px;
+margin: 18px 0;
+}
+
+.question {
+margin: 16px 0;
+padding-bottom: 12px;
+border-bottom: 1px solid #ececf4;
+}
+
+.question:last-child {
+border-bottom: none;
+}
+
+.question p {
+font-weight: bold;
+margin-bottom: 8px;
+}
+
+input[type="text"], select {
+border: 1px solid #cdd2e6;
+border-radius: 8px;
+padding: 9px;
+font-size: 15px;
+max-width: 100%;
+background: white;
+color: var(--text);
+}
+
+input[type="text"] {
+width: 220px;
+}
+
+select {
+min-width: 210px;
+}
+
+.word-bank {
+background: #eef0fa;
+padding: 13px;
+border-radius: 10px;
+font-size: 14px;
+margin: 12px 0;
+line-height: 2;
+}
+
+.feedback {
+margin-top: 12px;
+font-weight: bold;
+}
+
+.correct {
+color: var(--green);
+}
+
+.incorrect {
+color: var(--red);
+}
+
+.explanation {
+background: #f4f5fc;
+border-left: 4px solid var(--main);
+padding: 15px 18px;
+border-radius: 8px;
+margin: 15px 0;
+}
+
+.example {
+background: white;
+border-radius: 8px;
+padding: 10px 13px;
+margin: 8px 0;
+}
+
+.example strong {
+color: #53639f;
+}
+
+.table-wrap {
+overflow-x: auto;
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+min-width: 650px;
+margin: 15px 0;
+}
+
+th, td {
+border: 1px solid #e1e4f0;
+padding: 12px;
+text-align: left;
+}
+
+th {
+background: #e9edfb;
+color: #53639f;
+}
+
+tr:nth-child(even) {
+background: #fafaff;
+}
+
+.result {
+font-weight: bold;
+margin-top: 12px;
+}
+
+.score {
+background: #eef0fa;
+padding: 12px;
+border-radius: 10px;
+display: inline-block;
+margin-top: 10px;
+}
+
+footer {
+text-align: center;
+color: #999;
+padding: 25px;
+font-size: 13px;
+}
+
+@media(max-width:600px) {
+header h1 {
+font-size: 25px;
+}
+
+.section {
+padding: 17px;
+}
+
+input[type="text"] {
+width: 100%;
+margin-top: 5px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>English B1–B2</h1>
+<p>Vocabulary: Extreme Conditions & Grammar: Future Tenses</p>
+</header>
+
+<nav>
+<a href="#vocabulary">Vocabulary</a>
+<a href="#vocab-tasks">Vocabulary Tasks</a>
+<a href="#grammar">Grammar</a>
+<a href="#grammar-tasks">Grammar Practice</a>
+</nav>
+
+<div class="container">
+
+<!-- VOCABULARY -->
+
+<section class="section" id="vocabulary">
+<h2>1. Vocabulary Flashcards</h2>
+<p class="subtitle">Нажми на карточку, чтобы увидеть перевод.</p>
+
+<div class="cards" id="flashcards"></div>
+
+<div class="progress" id="cardProgress">
+Карточка 1 из 11
+</div>
+
+<div style="text-align:center; margin-top:18px;">
+<button class="secondary" onclick="flipAll()">Перевернуть все</button>
+<button class="secondary" onclick="resetCards()">Сбросить карточки</button>
+</div>
+</section>
+
+<!-- VOCABULARY TASKS -->
+
+<section class="section" id="vocab-tasks">
+<h2>2. Vocabulary Practice</h2>
+<p class="subtitle">Закрепи все слова в контексте.</p>
+
+<!-- TASK 1 -->
+
+<div class="task">
+<h3>Task 1. Choose the correct word</h3>
+<p>Выбери подходящее слово для каждого определения.</p>
+
+<div id="matchingTask"></div>
+
+<button onclick="checkMatching()">Check answers</button>
+<div id="matchingResult" class="result"></div>
+</div>
+
+<!-- TASK 2 -->
+
+<div class="task">
+<h3>Task 2. Complete the sentences</h3>
+<p>Вставь подходящее слово или выражение. Используй каждое слово один раз.</p>
+
+<div class="word-bank">
+<strong>Word bank:</strong><br>
+fragile · high altitude · heat · frostbite · nostrils ·
+collapse · pass out · atmospheric pressure ·
+lack of oxygen · have a fever · become dehydrated
+</div>
+
+<div id="gapTask"></div>
+
+<button onclick="checkGaps()">Check answers</button>
+<div id="gapResult" class="result"></div>
+</div>
+
+<!-- TASK 3 -->
+
+<div class="task">
+<h3>Task 3. Find the mistake</h3>
+<p>В каждом предложении есть одно неправильно употреблённое слово из изученной лексики. Исправь его.</p>
+
+<div id="mistakeTask"></div>
+
+<button onclick="checkMistakes()">Check answers</button>
+<div id="mistakeResult" class="result"></div>
+</div>
+</section>
+
+<!-- GRAMMAR -->
+
+<section class="section" id="grammar">
+<h2>3. Future Tenses: объяснение</h2>
+
+<p>
+В английском языке Future Simple, Future Continuous и Future Perfect
+описывают будущее, но помогают нам показать разные отношения к действию:
+решение, процесс или завершённость.
+</p>
+
+<h3>1. Future Simple</h3>
+
+<div class="explanation">
+<strong>Формула:</strong><br>
+Subject + will + V1
+<br><br>
+<strong>Отрицание:</strong> will not (won't) + V1<br>
+<strong>Вопрос:</strong> Will + subject + V1?
+</div>
+
+<p><strong>Когда используем?</strong></p>
+
+<ul>
+<li><strong>Предсказания и предположения:</strong> когда говорим, что, по нашему мнению, произойдёт в будущем.</li>
+<li><strong>Спонтанные решения:</strong> решение принимается в момент речи.</li>
+<li><strong>Обещания, предложения и просьбы.</strong></li>
+<li><strong>Будущие факты:</strong> события, которые произойдут в будущем.</li>
+</ul>
+
+<div class="example">
+<strong>I think</strong> the weather will get worse tomorrow.<br>
+Думаю, завтра погода ухудшится.
+</div>
+
+<div class="example">
+Don't worry. I will help you.<br>
+Не волнуйся. Я тебе помогу.
+</div>
+
+<div class="example">
+The expedition will start next Monday.<br>
+Экспедиция начнётся в следующий понедельник.
+</div>
+
+<p><strong>Типичные маркеры:</strong> tomorrow, next week, soon, probably, perhaps, I think, I hope.</p>
+
+<h3>2. Future Continuous</h3>
+
+<div class="explanation">
+<strong>Формула:</strong><br>
+Subject + will be + V-ing
+<br><br>
+<strong>Отрицание:</strong> will not be + V-ing<br>
+<strong>Вопрос:</strong> Will + subject + be + V-ing?
+</div>
+
+<p><strong>Когда используем?</strong></p>
+
+<ul>
+<li><strong>Действие будет происходить в определённый момент в будущем.</strong></li>
+<li><strong>Будущий процесс:</strong> мы представляем себя внутри действия.</li>
+<li><strong>Ожидаемое или запланированное событие:</strong> говорим о том, чем кто-то будет заниматься.</li>
+<li><strong>Вежливые вопросы о планах:</strong> интересуемся, что человек будет делать.</li>
+</ul>
+
+<div class="example">
+At 8 p.m. tomorrow, we will be climbing the mountain.<br>
+Завтра в 8 вечера мы будем подниматься на гору.
+</div>
+
+<div class="example">
+This time next week, I will be travelling across Europe.<br>
+В это время на следующей неделе я буду путешествовать по Европе.
+</div>
+
+<div class="example">
+Will you be using the computer this evening?<br>
+Ты будешь пользоваться компьютером сегодня вечером?
+</div>
+
+<p><strong>Типичные маркеры:</strong> this time tomorrow, at 5 p.m. tomorrow, all day tomorrow, this time next week.</p>
+
+<h3>3. Future Perfect</h3>
+
+<div class="explanation">
+<strong>Формула:</strong><br>
+Subject + will have + V3
+<br><br>
+<strong>Отрицание:</strong> will not have + V3<br>
+<strong>Вопрос:</strong> Will + subject + have + V3?
+</div>
+
+<p><strong>Когда используем?</strong></p>
+
+<ul>
+<li><strong>Завершённое действие к определённому моменту в будущем.</strong></li>
+<li><strong>Результат к будущему сроку:</strong> важно, что действие уже будет закончено.</li>
+<li><strong>Предположение о завершённости:</strong> говорим о том, что, вероятно, уже будет сделано.</li>
+</ul>
+
+<div class="example">
+By Friday, we will have completed the training.<br>
+К пятнице мы закончим тренировку.
+</div>
+
+<div class="example">
+By the time you arrive, I will have prepared everything.<br>
+К тому времени, как ты приедешь, я всё подготовлю.
+</div>
+
+<div class="example">
+In ten years, scientists will have developed new technologies.<br>
+Через десять лет учёные разработают новые технологии.
+</div>
+
+<p><strong>Типичные маркеры:</strong> by, by then, by the time, before, by the end of, in two years' time.</p>
+
+<h3>4. Сравнение трёх времён</h3>
+
+<div class="table-wrap">
+<table>
+<tr>
+<th>Время</th>
+<th>Что важно?</th>
+<th>Пример</th>
+</tr>
+<tr>
+<td><strong>Future Simple</strong></td>
+<td>Факт, решение, прогноз</td>
+<td>I will climb the mountain.</td>
+</tr>
+<tr>
+<td><strong>Future Continuous</strong></td>
+<td>Процесс в определённый момент</td>
+<td>I will be climbing the mountain at noon.</td>
+</tr>
+<tr>
+<td><strong>Future Perfect</strong></td>
+<td>Завершённость к сроку</td>
+<td>I will have climbed the mountain by noon.</td>
+</tr>
+</table>
+</div>
+
+<h3>5. Сравним на одной ситуации</h3>
+
+<div class="example">
+<strong>Future Simple:</strong><br>
+We will reach the camp tomorrow.<br>
+Мы доберёмся до лагеря завтра.
+</div>
+
+<div class="example">
+<strong>Future Continuous:</strong><br>
+At 10 a.m. tomorrow, we will be walking towards the camp.<br>
+Завтра в 10 утра мы будем идти к лагерю.
+</div>
+
+<div class="example">
+<strong>Future Perfect:</strong><br>
+By 10 a.m. tomorrow, we will have reached the camp.<br>
+К 10 утра завтра мы уже доберёмся до лагеря.
+</div>
+
+<div class="explanation">
+<strong>Важно!</strong><br>
+После when, before, after, as soon as, until и других временных союзов
+в придаточной части о будущем обычно используем Present Simple,
+а не will.
+<div class="example">
+When we arrive, the guide will meet us.<br>
+Когда мы приедем, гид нас встретит.
+</div>
+<div class="example">
+By the time we arrive, the guide will have prepared the equipment.<br>
+К тому времени, как мы приедем, гид подготовит снаряжение.
+</div>
+</div>
+
+<div class="explanation">
+<strong>Ещё один нюанс:</strong><br>
+С глаголами состояния (know, believe, understand, love, need и др.)
+обычно не используем Continuous. Например:
+<em>I will know the results tomorrow</em>, а не
+<em>I will be knowing the results tomorrow</em>.
+</div>
+
+</section>
+
+<!-- GRAMMAR TASKS -->
+
+<section class="section" id="grammar-tasks">
+<h2>4. Future Tenses Practice</h2>
+<p class="subtitle">Уровень B1–B2. Внимательно анализируй контекст.</p>
+
+<!-- GRAMMAR TASK 1 -->
+
+<div class="task">
+<h3>Task 1. Choose the correct tense</h3>
+<p>Выбери правильный вариант. Обращай внимание на смысл предложения.</p>
+
+<div id="tenseChoice"></div>
+
+<button onclick="checkTenseChoice()">Check answers</button>
+<div id="tenseChoiceResult" class="result"></div>
+</div>
+
+<!-- GRAMMAR TASK 2 -->
+
+<div class="task">
+<h3>Task 2. Complete the sentences</h3>
+<p>
+Раскрой скобки, используя Future Simple, Future Continuous
+или Future Perfect. Иногда нужно обратить внимание на временные союзы.
+</p>
+
+<div id="tenseGap"></div>
+
+<button onclick="checkTenseGap()">Check answers</button>
+<div id="tenseGapResult" class="result"></div>
+</div>
+
+<!-- GRAMMAR TASK 3 -->
+
+<div class="task">
+<h3>Task 3. Correct the mistakes</h3>
+<p>В каждом предложении есть ошибка в употреблении будущего времени. Перепиши предложение правильно.</p>
+
+<div id="correctionTask"></div>
+
+<button onclick="checkCorrections()">Check answers</button>
+<div id="correctionResult" class="result"></div>
+</div>
+
+<!-- GRAMMAR TASK 4 -->
+
+<div class="task">
+<h3>Task 4. Complete the story</h3>
+<p>
+Прочитай текст о подготовке экспедиции. Заполни пропуски,
+используя глаголы в скобках в правильном будущем времени.
+</p>
+
+<div class="explanation">
+The team is preparing for an expedition to the Himalayas.
+They have a lot of work to do before they leave.
+</div>
+
+<div id="storyTask"></div>
+
+<button onclick="checkStory()">Check answers</button>
+<div id="storyResult" class="result"></div>
+</div>
+
+</section>
+
+</div>
+
+<footer>
+English B1–B2 · Vocabulary & Grammar Practice
+</footer>
+
+<script>
+
+/* FLASHCARDS */
+
+const vocabulary = [
+["fragile", "хрупкий; ломкий"],
+["high altitude", "большая высота; высокогорье"],
+["heat", "жара; высокая температура"],
+["frostbite", "обморожение"],
+["nostrils", "ноздри"],
+["to collapse", "рухнуть; обрушиться; потерять силы"],
+["to pass out", "потерять сознание"],
+["atmospheric pressure", "атмосферное давление"],
+["lack of oxygen", "нехватка кислорода"],
+["have a fever", "иметь температуру; температурить"],
+["become dehydrated", "обезвоживаться"]
+];
+
+const flashcards = document.getElementById("flashcards");
+
+vocabulary.forEach((item, index) => {
+const card = document.createElement("div");
+card.className = "flip-card";
+
+card.innerHTML = `
+<div class="flip-inner">
+<div class="flip-front">
+<strong>${item[0]}</strong>
+<small>Нажми, чтобы перевернуть</small>
+</div>
+<div class="flip-back">
+${item[1]}
+</div>
+</div>
+`;
+
+card.addEventListener("click", () => {
+card.classList.toggle("flipped");
+updateCardProgress();
+});
+
+flashcards.appendChild(card);
+});
+
+function updateCardProgress() {
+const flipped = document.querySelectorAll(".flip-card.flipped").length;
+document.getElementById("cardProgress").textContent =
+`Перевёрнуто карточек: ${flipped} из ${vocabulary.length}`;
+}
+
+function flipAll() {
+document.querySelectorAll(".flip-card").forEach(card => {
+card.classList.add("flipped");
+});
+updateCardProgress();
+}
+
+function resetCards() {
+document.querySelectorAll(".flip-card").forEach(card => {
+card.classList.remove("flipped");
+});
+updateCardProgress();
+}
+
+/* VOCAB TASK 1 */
+
+const matchingQuestions = [
+["Something that can break or be damaged easily.", "fragile"],
+["The condition of being at a great height above sea level.", "high altitude"],
+["Very hot weather or high temperature.", "heat"],
+["An injury caused by extreme cold.", "frostbite"],
+["The two openings of the nose.", "nostrils"],
+["To fall down suddenly or lose strength.", "collapse"],
+["To suddenly become unconscious.", "pass out"],
+["The force exerted by the air around the Earth.", "atmospheric pressure"],
+["Not having enough of the gas we breathe.", "lack of oxygen"],
+["To have a higher than normal body temperature.", "have a fever"],
+["To lose too much water from your body.", "become dehydrated"]
+];
+
+const wordOptions = vocabulary.map(x => x[0]);
+
+function shuffle(array) {
+return [...array].sort(() => Math.random() - 0.5);
+}
+
+const shuffledWords = shuffle(wordOptions);
+
+document.getElementById("matchingTask").innerHTML =
+matchingQuestions.map((q, i) => `
+<div class="question">
+<p>${i + 1}. ${q[0]}</p>
+<select id="match${i}">
+<option value="">Choose a word</option>
+${shuffledWords.map(w => `<option value="${w}">${w}</option>`).join("")}
+</select>
+</div>
+`).join("");
+
+function checkMatching() {
+let score = 0;
+
+matchingQuestions.forEach((q, i) => {
+const answer = document.getElementById("match" + i).value;
+if (answer === q[1]) score++;
+});
+
+document.getElementById("matchingResult").innerHTML =
+`Your score: ${score} / ${matchingQuestions.length}`;
+}
+
+/* VOCAB TASK 2 */
+
+const gapQuestions = [
+["The glass equipment is very ________, so handle it carefully.", "fragile"],
+["Climbing at ________ can be difficult because the air is thinner.", "high altitude"],
+["The extreme ________ made it difficult to continue walking.", "heat"],
+["The climber suffered from ________ after spending hours in the snow.", "frostbite"],
+["Breathe in slowly through your ________.", "nostrils"],
+["The old bridge may ________ if too many people stand on it.", "collapse"],
+["He felt dizzy and suddenly began to ________.", "pass out"],
+["At high altitudes, ________ is lower than at sea level.", "atmospheric pressure"],
+["A ________ can make physical activity much harder.", "lack of oxygen"],
+["If you ________, you should rest and drink fluids.", "have a fever"],
+["You may ________ if you do not drink enough water.", "become dehydrated"]
+];
+
+document.getElementById("gapTask").innerHTML =
+gapQuestions.map((q, i) => `
+<div class="question">
+<p>${i + 1}. ${q[0]}</p>
+<input type="text" id="gap${i}" placeholder="Your answer">
+</div>
+`).join("");
+
+function normalize(text) {
+return text.toLowerCase().trim().replace(/[.,!?]/g, "").replace(/\s+/g, " ");
+}
+
+function checkGaps() {
+let score = 0;
+
+gapQuestions.forEach((q, i) => {
+const answer = normalize(document.getElementById("gap" + i).value);
+if (answer === normalize(q[1])) score++;
+});
+
+document.getElementById("gapResult").innerHTML =
+`Your score: ${score} / ${gapQuestions.length}`;
+}
+
+/* VOCAB TASK 3 */
+
+const mistakeQuestions = [
+["The climber's nose has two nostrils, one on each side of his mouth.", "nose"],
+["The metal box is very fragile, so it is impossible to break.", "easy to break"],
+["The mountain rescue team worked in high altitude.", "at high altitude"],
+["He had frostbite because he spent too long in the hot desert.", "extreme cold"],
+["The building passed out during the earthquake.", "collapsed"],
+["She collapsed because she suddenly became unconscious.", "passed out"],
+["The atmospheric pressure is the amount of oxygen in the air.", "force exerted by the air"],
+["A lack of oxygen means there is too much oxygen in the air.", "not enough oxygen"],
+["If you become dehydrated, your body loses too much water.", "correct"],
+["If you have a fever, your body temperature is lower than normal.", "higher than normal"],
+["Extreme heat can cause people to become dehydrated.", "correct"]
+];
+
+document.getElementById("mistakeTask").innerHTML =
+mistakeQuestions.map((q, i) => `
+<div class="question">
+<p>${i + 1}. ${q[0]}</p>
+<input type="text" id="mistake${i}" placeholder="Correct the mistake">
+</div>
+`).join("");
+
+function checkMistakes() {
+let score = 0;
+
+const answers = [
+["nostrils", "nose"],
+["fragile", "easy to break"],
+["at high altitude", "high altitude"],
+["frostbite", "extreme cold"],
+["collapsed", "collapse"],
+["passed out", "pass out"],
+["atmospheric pressure", "force exerted by the air"],
+["lack of oxygen", "not enough oxygen"],
+["correct", "correct"],
+["higher than normal", "higher than normal"],
+["correct", "correct"]
+];
+
+mistakeQuestions.forEach((q, i) => {
+const user = normalize(document.getElementById("mistake" + i).value);
+if (user === normalize(answers[i][1]) ||
+(i === 0 && user === "nostrils") ||
+(i === 1 && user === "easy to break") ||
+(i === 2 && user === "at high altitude") ||
+(i === 3 && user === "extreme cold") ||
+(i === 4 && user === "collapsed") ||
+(i === 5 && user === "passed out") ||
+(i === 6 && user === "force exerted by the air") ||
+(i === 7 && user === "not enough oxygen") ||
+(i === 8 && user === "correct") ||
+(i === 9 && user === "higher than normal") ||
+(i === 10 && user === "correct")) {
+score++;
+}
+});
+
+document.getElementById("mistakeResult").innerHTML =
+`Your score: ${score} / ${mistakeQuestions.length}<br>
+<small>В некоторых предложениях нужно заменить выделенное по смыслу выражение.</small>`;
+}
+
+/* GRAMMAR TASK 1 */
+
+const tenseChoiceQuestions = [
+{
+q: "1. Don't worry, I ______ you with your equipment.",
+options: ["will help", "will be helping", "will have helped"],
+a: "will help"
+},
+{
+q: "2. This time tomorrow, we ______ over the mountains.",
+options: ["will fly", "will be flying", "will have flown"],
+a: "will be flying"
+},
+{
+q: "3. By the end of the month, the scientists ______ their research.",
+options: ["will finish", "will be finishing", "will have finished"],
+a: "will have finished"
+},
+{
+q: "4. I think temperatures ______ significantly next week.",
+options: ["will rise", "will be rising", "will have risen"],
+a: "will rise"
+},
+{
+q: "5. At 9 p.m. tonight, the rescue team ______ for the missing climbers.",
+options: ["will search", "will be searching", "will have searched"],
+a: "will be searching"
+},
+{
+q: "6. By the time the helicopter arrives, the climbers ______ the emergency shelter.",
+options: ["will reach", "will be reaching", "will have reached"],
+a: "will have reached"
+},
+{
+q: "7. I promise I ______ anyone about your plans.",
+options: ["won't tell", "won't be telling", "won't have told"],
+a: "won't tell"
+},
+{
+q: "8. At this time next year, she ______ her medical degree.",
+options: ["will complete", "will be completing", "will have completed"],
+a: "will have completed"
+},
+{
+q: "9. Will you ______ the first aid course this weekend?",
+options: ["attend", "be attending", "have attended"],
+a: "be attending"
+},
+{
+q: "10. By 2030, many cities ______ new environmental policies.",
+options: ["will introduce", "will be introducing", "will have introduced"],
+a: "will have introduced"
+}
+];
+
+document.getElementById("tenseChoice").innerHTML =
+tenseChoiceQuestions.map((q, i) => `
+<div class="question">
+<p>${q.q}</p>
+<select id="tc${i}">
+<option value="">Choose an answer</option>
+${q.options.map(o => `<option value="${o}">${o}</option>`).join("")}
+</select>
+</div>
+`).join("");
+
+function checkTenseChoice() {
+let score = 0;
+
+tenseChoiceQuestions.forEach((q, i) => {
+if (document.getElementById("tc" + i).value === q.a) score++;
+});
+
+document.getElementById("tenseChoiceResult").innerHTML =
+`Your score: ${score} / ${tenseChoiceQuestions.length}`;
+}
+
+/* GRAMMAR TASK 2 */
+
+const tenseGapQuestions = [
+["By the time we reach the summit, we ______ (spend) six hours climbing.", "will have spent"],
+["I think the weather ______ (improve) by tomorrow.", "will improve"],
+["At 6 a.m. tomorrow, the team ______ (prepare) for the next stage.", "will be preparing"],
+["Don't call me at 8. I ______ (drive) to the airport.", "will be driving"],
+["By next winter, they ______ (build) a new rescue centre.", "will have built"],
+["When the guide ______ (arrive), we will start the briefing.", "arrives"],
+["I am sure you ______ (enjoy) the expedition.", "will enjoy"],
+["This time next month, we ______ (stay) in a mountain hotel.", "will be staying"],
+["By the end of the training, everyone ______ (learn) basic survival skills.", "will have learned"],
+["As soon as the temperature ______ (drop), we will return to the camp.", "drops"]
+];
+
+document.getElementById("tenseGap").innerHTML =
+tenseGapQuestions.map((q, i) => `
+<div class="question">
+<p>${i + 1}. ${q[0]}</p>
+<input type="text" id="tg${i}" placeholder="Your answer">
+</div>
+`).join("");
+
+function checkTenseGap() {
+let score = 0;
+
+tenseGapQuestions.forEach((q, i) => {
+const user = normalize(document.getElementById("tg" + i).value);
+const accepted = [q[1]];
+
+if (i === 5) accepted.push("arrives");
+if (i === 9) accepted.push("drops");
+
+if (accepted.some(a => normalize(a) === user)) score++;
+});
+
+document.getElementById("tenseGapResult").innerHTML =
+`Your score: ${score} / ${tenseGapQuestions.length}`;
+}
+
+/* GRAMMAR TASK 3 */
+
+const corrections = [
+["By next Friday, we will finish the project.", "By next Friday, we will have finished the project."],
+["This time tomorrow, I will climb the mountain.", "This time tomorrow, I will be climbing the mountain."],
+["When she will arrive, we will start the meeting.", "When she arrives, we will start the meeting."],
+["At 10 p.m., they will have sleep for three hours.", "At 10 p.m., they will have been sleeping for three hours."],
+["I think he will being tired after the journey.", "I think he will be tired after the journey."],
+["By the end of the week, she will write five reports.", "By the end of the week, she will have written five reports."],
+["At this time next week, we will have travelled through Italy.", "At this time next week, we will be travelling through Italy."],
+["I will be knowing the answer tomorrow.", "I will know the answer tomorrow."]
+];
+
+document.getElementById("correctionTask").innerHTML =
+corrections.map((q, i) => `
+<div class="question">
+<p>${i + 1}. ${q[0]}</p>
+<input type="text" id="cor${i}" placeholder="Rewrite the sentence" style="width:100%">
+</div>
+`).join("");
+
+function checkCorrections() {
+let score = 0;
+
+corrections.forEach((q, i) => {
+const user = normalize(document.getElementById("cor" + i).value);
+const correct = normalize(q[1]);
+
+if (user === correct) score++;
+});
+
+document.getElementById("correctionResult").innerHTML =
+`Your score: ${score} / ${corrections.length}<br>
+<small>Для полного балла нужно написать предложение целиком.</small>`;
+}
+
+/* GRAMMAR TASK 4 */
+
+const storyQuestions = [
+["By the time the expedition begins, the team ______ (complete) all their training.", "will have completed"],
+["At 7 a.m. on Monday, they ______ (travel) towards the base camp.", "will be travelling"],
+["The weather forecast says that it ______ (be) cold at night.", "will be"],
+["By the end of the first week, they ______ (reach) a much higher altitude.", "will have reached"],
+["At noon on Wednesday, the guides ______ (check) everyone's equipment.", "will be checking"],
+["When the team ______ (arrive) at the next camp, they will have a short rest.", "arrives"],
+["I am sure the experience ______ (teach) them a lot.", "will teach"],
+["By the time they return home, they ______ (see) some incredible landscapes.", "will have seen"]
+];
+
+document.getElementById("storyTask").innerHTML =
+storyQuestions.map((q, i) => `
+<div class="question">
+<p>${i + 1}. ${q[0]}</p>
+<input type="text" id="story${i}" placeholder="Your answer">
+</div>
+`).join("");
+
+function checkStory() {
+let score = 0;
+
+storyQuestions.forEach((q, i) => {
+const user = normalize(document.getElementById("story" + i).value);
+if (user === normalize(q[1])) score++;
+});
+
+document.getElementById("storyResult").innerHTML =
+`Your score: ${score} / ${storyQuestions.length}`;
+}
+
+</script>
+
+</body>
+</html>
